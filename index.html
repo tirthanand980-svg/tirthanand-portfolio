@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tirthanand Chute — Mathematics and STEM Educator, activity-based learning facilitator and educational content creator.">
+  <meta name="theme-color" content="#101827">
+  <title>Tirthanand Chute | Mathematics & STEM Educator</title>
+  <style>
+    :root {
+      --ink:#172033; --muted:#657087; --paper:#f7f8fc; --white:#fff;
+      --navy:#101827; --purple:#7257e8; --orange:#ff9b54; --teal:#36b8aa;
+      --line:#e8eaf2; --shadow:0 18px 55px rgba(25,35,60,.09);
+      --radius:24px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(16,24,39,.94);backdrop-filter:blur(14px);color:#fff}
+    .nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;letter-spacing:.2px;font-size:1.05rem}
+    .brand span{color:var(--orange)}
+    .nav-links{display:flex;gap:24px;font-size:.9rem;color:#d6dbea}
+    .nav-links a:hover{color:#fff}
+    .menu{display:none;background:none;border:1px solid #526078;color:white;border-radius:10px;padding:8px 12px}
+    .hero{background:var(--navy);color:white;overflow:hidden;position:relative}
+    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(1px);opacity:.22;pointer-events:none}
+    .hero:before{width:420px;height:420px;background:var(--purple);right:-100px;top:-190px}
+    .hero:after{width:280px;height:280px;background:var(--orange);left:-150px;bottom:-170px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center;padding:88px 0 94px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ffd0a8;font-size:.78rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:26px;height:2px;background:var(--orange)}
+    h1{font-size:clamp(2.7rem,6vw,5.1rem);line-height:1.04;letter-spacing:-2.8px;margin:20px 0}
+    h1 span{color:#ffb16e}
+    .hero p{color:#cbd3e2;font-size:1.12rem;max-width:650px;margin:0 0 28px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:999px;font-weight:750;font-size:.92rem;transition:.2s}
+    .btn-primary{background:var(--orange);color:#211b19}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 25px #ff9b5444}
+    .btn-ghost{border:1px solid #59647a;color:#fff}
+    .btn-ghost:hover{background:#ffffff12}
+    .profile-art{justify-self:end;width:min(300px,100%);aspect-ratio:1;border-radius:38% 62% 55% 45% / 45% 42% 58% 55%;background:linear-gradient(145deg,#8b78f3,#42c8b5);display:grid;place-items:center;position:relative;box-shadow:0 25px 70px #0005;transform:rotate(4deg)}
+    .profile-art:before{content:"";position:absolute;inset:14px;border:1px dashed #ffffffa8;border-radius:inherit}
+    .initials{font-size:5.3rem;font-weight:900;letter-spacing:-8px;color:white;transform:rotate(-4deg);text-shadow:0 8px 20px #24204b44}
+    .float-tag{position:absolute;background:#fff;color:var(--ink);padding:10px 14px;border-radius:14px;font-size:.78rem;font-weight:800;box-shadow:var(--shadow);transform:rotate(-4deg)}
+    .tag-one{top:12%;right:-28px}.tag-two{bottom:12%;left:-35px;transform:rotate(5deg)}
+    section{padding:82px 0}
+    .section-head{max-width:700px;margin-bottom:34px}
+    .kicker{color:var(--purple);font-size:.76rem;font-weight:850;letter-spacing:1.7px;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-1.2px;margin:9px 0 12px}
+    .lead{color:var(--muted);font-size:1.04rem;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+    .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+    .panel p{color:var(--muted);margin:0 0 14px}
+    .principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+    .principle{background:#f3f1ff;border-radius:16px;padding:15px;font-weight:800;font-size:.9rem}
+    .principle:nth-child(2){background:#fff2e8}.principle:nth-child(3){background:#e9f8f5}.principle:nth-child(4){background:#edf2ff}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .stat{background:var(--navy);color:white;border-radius:18px;padding:22px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between}
+    .stat strong{font-size:2rem;line-height:1;color:#ffb16e}
+    .stat span{font-size:.82rem;color:#d1d8e5}
+    .timeline{display:grid;gap:16px}
+    .job{display:grid;grid-template-columns:170px 1fr;gap:24px;background:white;border:1px solid var(--line);border-radius:20px;padding:24px}
+    .job-date{font-weight:850;color:var(--purple);font-size:.9rem}
+    .job h3{margin:0 0 4px;font-size:1.18rem}
+    .job .org{font-weight:750;color:#59647a;margin-bottom:10px}
+    .job p{color:var(--muted);margin:0}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+    .chip{background:#f0efff;color:#5845c6;padding:5px 10px;border-radius:999px;font-size:.75rem;font-weight:800}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{border-radius:22px;padding:26px;min-height:225px;position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .project:nth-child(1){background:#f0edff}.project:nth-child(2){background:#fff0e5}.project:nth-child(3){background:#e7f7f4}.project:nth-child(4){background:#edf1ff}
+    .project .number{font-size:.78rem;font-weight:900;letter-spacing:1.5px;color:#737c90}
+    .project h3{font-size:1.35rem;margin:13px 0 8px}
+    .project p{color:#586276;margin:0;max-width:470px}
+    .project .symbol{position:absolute;right:18px;bottom:-24px;font-size:7rem;opacity:.12;line-height:1}
+    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .work-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+    .work-icon{width:44px;height:44px;border-radius:14px;background:#f0edff;display:grid;place-items:center;font-size:1.35rem;margin-bottom:14px}
+    .work-card h3{margin:0 0 7px;font-size:1.03rem}
+    .work-card p{margin:0;color:var(--muted);font-size:.9rem}
+    .education{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .edu{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}
+    .edu .year{font-size:.78rem;font-weight:850;color:var(--teal)}
+    .edu h3{font-size:1rem;margin:9px 0 5px}
+    .edu p{font-size:.88rem;color:var(--muted);margin:0}
+    .cta{background:var(--navy);color:white;border-radius:28px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .cta p{color:#cbd3e2;margin:8px 0 0}
+    .cta h2{margin:0}
+    footer{padding:30px 0;color:#778096;font-size:.86rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .social{display:flex;gap:16px;flex-wrap:wrap;color:#4e5870;font-weight:750}
+    .social a:hover{color:var(--purple)}
+    @media(max-width:800px){
+      .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#101827;padding:18px 24px;flex-direction:column}
+      .nav-links.open{display:flex}.menu{display:block}
+      .hero-grid{grid-template-columns:1fr;padding:65px 0 75px;gap:48px}
+      .profile-art{justify-self:center;width:220px}
+      .about-grid{grid-template-columns:1fr}
+      .job{grid-template-columns:1fr;gap:8px}
+      .work-grid{grid-template-columns:1fr 1fr}
+      .education{grid-template-columns:1fr}
+      .cta{display:block;padding:30px}.cta .btn{margin-top:22px}
+    }
+    @media(max-width:520px){
+      .wrap{width:min(100% - 28px,1120px)}
+      section{padding:62px 0}
+      .projects,.work-grid{grid-template-columns:1fr}
+      .principles{grid-template-columns:1fr 1fr}
+      .stats{gap:9px}.stat{padding:16px;min-height:115px}.stat strong{font-size:1.6rem}
+      h1{letter-spacing:-1.7px}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">TIRTHANAND<span>.</span></a>
+      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button>
+      <nav class="nav-links">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+        <a href="#work">My Work</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Educator · Creator · Explorer</div>
+          <h1>Making learning<br><span>hands-on & joyful.</span></h1>
+          <p>I’m Tirthanand Chute, a Mathematics and STEM educator passionate about learning through curiosity, exploration, puzzles and real-world experiences.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
+            <a class="btn btn-ghost" href="mailto:tirthanand980@gmail.com">Get in touch</a>
+          </div>
+        </div>
+        <div class="profile-art" aria-label="Profile photo placeholder">
+          <div class="initials">TC</div>
+          <div class="float-tag tag-one">STEM Educator</div>
+          <div class="float-tag tag-two">Curiosity first ✦</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">A little about me</div><h2>Learning begins with a question.</h2>
+          <p class="lead">I believe mathematics and science become meaningful when learners can touch, observe, question, experiment and discover.</p></div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>I am a Mathematics and STEM educator with experience in activity-based teaching, mathematics laboratory development, educational content creation, student engagement and teacher workshops.</p>
+            <p>My work brings together simple materials, creative experiments and thoughtful questions to help learners connect classroom concepts with the world around them. I enjoy designing puzzles, manuals, presentations and hands-on activities for children and educators.</p>
+            <p>Through <strong>WonderLab</strong>, I am building a space to share activities, recorded sessions and learning resources that encourage everyone to explore and create.</p>
+            <div class="principles">
+              <div class="principle">🔎 Engagement</div><div class="principle">👀 Observation</div>
+              <div class="principle">💡 Reasoning</div><div class="principle">🌱 Perseverance</div>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>40+</strong><span>Puzzle and activity manuals contributed to</span></div>
+            <div class="stat"><strong>11</strong><span>Indian states reached by the Curiosity Program</span></div>
+            <div class="stat"><strong>453</strong><span>AMC schools in the Project SPARK initiative</span></div>
+            <div class="stat"><strong>2 lakh+</strong><span>Girls reached through the Curiosity Program</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" style="background:#fff">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">My journey</div><h2>Professional experience</h2><p class="lead">Working with students, teachers and learning teams to make STEM education engaging and accessible.</p></div>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-date">April 2025 – Present</div>
+            <div><h3>Project Assistant-I</h3><div class="org">Center for Creative Learning (CCL), IIT Gandhinagar</div>
+              <p>Contributing to hands-on STEM learning initiatives, educational content and activity development. Work includes Project SPARK with Ahmedabad Municipal Corporation schools, the Curiosity Program for KGBV girls, Eklavya support, school sessions, workshops and learning resources.</p>
+              <div class="chips"><span class="chip">Project SPARK</span><span class="chip">Curiosity Program</span><span class="chip">Content creation</span><span class="chip">Workshops</span></div></div>
+          </article>
+          <article class="job">
+            <div class="job-date">August 2022 – March 2025</div>
+            <div><h3>Mathematics Educator / Mathematics Laboratory In-charge</h3><div class="org">Bajaj Science Education Center, Wardha</div>
+              <p>Designed and facilitated hands-on mathematics activities for Grades 5–10 using everyday materials. Supported entrance-exam preparation, classroom teaching, school outreach and practical mathematics learning.</p>
+              <div class="chips"><span class="chip">Maths lab</span><span class="chip">Grades 5–10</span><span class="chip">School outreach</span></div></div>
+          </article>
+          <article class="job">
+            <div class="job-date">2024 · 6 months</div>
+            <div><h3>Clock-hour Assistant Professor – Mathematics</h3><div class="org">Bajaj College of Science, Wardha</div>
+              <p>Supported postgraduate Mathematics teaching and academic learning.</p>
+              <div class="chips"><span class="chip">Higher education</span><span class="chip">Mathematics</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Where I contribute</div><h2>Projects & initiatives</h2><p class="lead">A selection of programmes that connect curiosity, creativity and learning at scale.</p></div>
+        <div class="projects">
+          <article class="project"><div class="number">01 / SCHOOL STEM</div><h3>Project SPARK</h3><p>A CCL initiative with Ahmedabad Municipal Corporation School Board, bringing hands-on STEM experiences, school visits and activity-based sessions to municipal schools.</p><div class="symbol">⚡</div></article>
+          <article class="project"><div class="number">02 / DIGITAL LEARNING</div><h3>Curiosity Program</h3><p>Online STEM sessions for girls in Kasturba Gandhi Balika Vidyalayas, using demonstrations, simple experiments, polls and worksheets to spark scientific thinking.</p><div class="symbol">✦</div></article>
+          <article class="project"><div class="number">03 / TEACHER SUPPORT</div><h3>3030 Eklavya</h3><p>Supporting teacher professional development through learning materials, presentations and programme coordination.</p><div class="symbol">📚</div></article>
+          <article class="project"><div class="number">04 / CREATIVE LEARNING</div><h3>Mathematics Laboratory</h3><p>Creating and facilitating puzzles, manipulatives and low-cost activities that help learners explore mathematical ideas beyond textbooks.</p><div class="symbol">∑</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" style="background:#fff">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">What I create</div><h2>My creative work</h2><p class="lead">Resources and experiences designed to help learners discover concepts for themselves.</p></div>
+        <div class="work-grid">
+          <article class="work-card"><div class="work-icon">🧩</div><h3>Puzzles & activity manuals</h3><p>Step-by-step activity instructions, learning outcomes, questions and explanations for hands-on exploration.</p></article>
+          <article class="work-card"><div class="work-icon">🎥</div><h3>Recorded learning sessions</h3><p>Video sessions and demonstrations that make activities accessible beyond the classroom.</p></article>
+          <article class="work-card"><div class="work-icon">📝</div><h3>Worksheets & printables</h3><p>Printable templates and practice sheets to support observation, reasoning and experimentation.</p></article>
+          <article class="work-card"><div class="work-icon">📊</div><h3>Presentations</h3><p>Visual presentations for student sessions, teacher workshops and educational programmes.</p></article>
+          <article class="work-card"><div class="work-icon">🧪</div><h3>Hands-on STEM activities</h3><p>Low-cost experiments and mathematics activities using familiar, everyday materials.</p></article>
+          <article class="work-card"><div class="work-icon">🎤</div><h3>Workshops & facilitation</h3><p>Facilitating engaging sessions for students, teachers and educators.</p></article>
+        </div>
+        <div style="margin-top:24px"><a class="btn btn-primary" href="https://github.com/tirthanand980-svg/wonderlab" target="_blank" rel="noopener">Explore WonderLab ↗</a></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Academic background</div><h2>Education</h2></div>
+        <div class="education">
+          <article class="edu"><div class="year">JULY 2024</div><h3>Bachelor of Education (B.Ed.)</h3><p>Kasturba College of Education, Borgaon Meghe, Wardha</p></article>
+          <article class="edu"><div class="year">JULY 2022</div><h3>M.Sc. Mathematics</h3><p>Bajaj College of Science, Wardha · First Division with Distinction</p></article>
+          <article class="edu"><div class="year">2019</div><h3>B.Sc. – Physics, Chemistry & Mathematics</h3><p>Jagat Arts, Commerce & Indiraben Hariharbhai Patel Science College, Goregaon</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="cta">
+          <div><div class="kicker" style="color:#ffb16e">Let's connect</div><h2>Have an idea to explore?</h2><p>I'm always interested in meaningful conversations around mathematics, STEM education and creative learning.</p></div>
+          <a class="btn btn-primary" href="mailto:tirthanand980@gmail.com">Email me ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>© <span id="year"></span> Tirthanand Chute · Made with curiosity.</div>
+      <div class="social">
+        <a href="https://youtube.com/@tirthanandchute" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/chutetirthanand/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://github.com/tirthanand980-svg/wonderlab" target="_blank" rel="noopener">WonderLab</a>
+        <!-- Add your LinkedIn profile URL here when ready -->
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
